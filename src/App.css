@@ -1,0 +1,38 @@
+.cat-item{
+  transition: 0.3s;
+}
+
+.cat-item:hover{
+  background-color: #6C3FA0;
+  color: white;
+}
+ 
+.sidebar{
+  height: 90vh;
+  overflow: scroll;
+}
+
+.product{
+  transition: 0.5s;
+}
+
+.product:hover{
+  background-color: #d4d1a8 !important;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.cart{
+  background-color: #fffdd0;
+}
+
+.card{
+  transition: 0.5 !important;
+}
+
+.card:hover{
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.navbar-color{
+  background-color: #6C3FA0 !important;
+}
