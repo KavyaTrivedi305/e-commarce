@@ -1,13 +1,13 @@
 import React from 'react'
-import { increment, decrement, billProduct } from '../counter/counterSlice';
-import { useSelector, useDispatch } from 'react-redux'
+
+import { useSelector } from 'react-redux'
 import Button from 'react-bootstrap/Button';
 import Modal from 'react-bootstrap/Modal';
 
 const Bill = ({ show, setShow }) => {
     let billData = useSelector((state) => state.counter.cart)
     const handleClose = () => setShow(false);
-    const handleShow = () => setShow(true);
+
     let total = 0
 
     return (

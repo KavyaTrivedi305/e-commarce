@@ -1,12 +1,12 @@
 import React, { useState } from 'react'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { FaCartShopping } from "react-icons/fa6";
-import { useDispatch, useSelector } from 'react-redux';
-import { increment, decrement, billProduct } from '../counter/counterSlice';
+import {  useSelector } from 'react-redux';
+
 import Bill from './Bill';
 
 const Header = () => {
-  const data = useSelector((state) => state)
+
   let cartData = useSelector((state) => state.counter.cart)
   let [modelopen, setModelopen] = useState(false)
   return (

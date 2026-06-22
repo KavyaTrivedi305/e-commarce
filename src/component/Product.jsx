@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import axios from 'axios'
 import { FaStar } from "react-icons/fa"; 
 import { useSelector, useDispatch } from 'react-redux'
-import { increment, decrement, billProduct } from '../counter/counterSlice';
+import {billProduct } from '../counter/counterSlice';
 
 const Product = () => {
     let [prodata, setProdata] = useState([])
