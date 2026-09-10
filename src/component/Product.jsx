@@ -30,7 +30,7 @@ const Product = () => {
                 {
                     prodata.map((item, index) => {
                         return (
-                            <div className='col-4 mb-3' key={index}>
+                            <div className='col-lg-4 col-md-6 col-sm-11 mb-3' key={index}>
                                 <div
                                     className="card h-100"
                                     style={{

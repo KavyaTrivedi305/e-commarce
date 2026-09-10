@@ -20,14 +20,17 @@ export const counterSlice = createSlice({
     incrementByAmount: (state, action) => {
       state.value += action.payload
     },
-    billProduct:(state,action) =>{
-      console.log(action.payload)
-       state.cart.push(action.payload)
-      
+    billProduct: (state, action) => {
+      const product = action.payload
+      const existing = state.cart.find((item) => item.id === product.id)
+      if (existing) {
+        existing.qty = (existing.qty || 1) + 1
+      } else {
+        state.cart.push({ ...product, qty: 1 })
+      }
     }
-    
   }
 })
-export const { increment, decrement, incrementByAmount ,billProduct} = counterSlice.actions
+export const { increment, decrement, incrementByAmount, billProduct} = counterSlice.actions
 
 export default counterSlice.reducer
